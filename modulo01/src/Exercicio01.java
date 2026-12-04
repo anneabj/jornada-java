@@ -4,7 +4,7 @@ import java.util.Scanner;
  * Exercício 01 - Faça um programa para ler dois valores inteiros, e depois mostrar na tela
  * a soma desses números com uma mensagem explicativa, conforme exemplos.
  */
-public class exercicio01 {
+public class Exercicio01 {
 	
 	public static void main(String[] args) {
 		
@@ -12,6 +12,7 @@ public class exercicio01 {
 		
 		int x, y, soma;
 		
+		// Entrada de dados
 		System.out.println("=== Vamos Somar ===");
 		
 		System.out.print("Digite o 1° número: ");
@@ -19,8 +20,11 @@ public class exercicio01 {
 		
 		System.out.print("Digite o 2° número: ");
 		y = sc.nextInt();
+		
+		// Processamento
 		soma = x + y;
 		
+		// Saída de dados
 		System.out.printf("\nA soma de %d + %d é igual a %d.", x, y, soma);
 		
 		sc.close();

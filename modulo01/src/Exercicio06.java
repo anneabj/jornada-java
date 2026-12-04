@@ -9,33 +9,41 @@ import java.util.Scanner;
  * d) a área do quadrado que tem lado B.
  * e) a área do retângulo que tem lados A e B.
  */
-public class exercicio06 {
+public class Exercicio06 {
 	
 	public static void main(String[] args) {
 		
 		Scanner sc = new Scanner(System.in);
 		
-		double a, b, c, areaTriangulo, areaCirculo, areaTrapezio, areaQuadrado, areaRetangulo, pi;
+		double a, b, c;
+
+		double pi = 3.14159;
+		double areaTriangulo;
+		double areaCirculo;
+		double areaTrapezio;
+		double areaQuadrado;
+		double areaRetangulo;
 		
-		pi = 3.14159;
-		
+		// Entrada de dados
 		System.out.println("\n=== Vamos calcular a área de algumas formas geometricas ===\n");
 		
 		System.out.print("Informe o valor de 'a': ");
-		a = sc.nextFloat();
+		a = sc.nextDouble();
 		
 		System.out.print("Informe o valor de 'b': ");
-		b = sc.nextFloat();
+		b = sc.nextDouble();
 		
 		System.out.print("Informe o valor de 'c': ");
-		c = sc.nextFloat();
+		c = sc.nextDouble();
 		
+		// Processamento
 		areaTriangulo = (a * c) / 2;
 		areaCirculo = pi * Math.pow(c, 2.00);
 		areaTrapezio = ((a + b) * c) / 2;
 		areaQuadrado = Math.pow(b, 2.00);
 		areaRetangulo = a * b;
 		
+		// Saída de dados
 		System.out.printf("\nA área do Triângulo é igual a: %.3f", areaTriangulo);
 		System.out.printf("\nA área do Círculo é igual a: %.3f", areaCirculo);
 		System.out.printf("\nA área do Trapezio é igual a: %.3f", areaTrapezio);

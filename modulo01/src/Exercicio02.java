@@ -6,22 +6,26 @@ import java.util.Scanner;
  * Fórmula da área: area = pi.raio²
  * Considere o valor de pi = 3.14159
  */
-public class exercicio02 {
+public class Exercicio02 {
 	public static void main(String[] args) {
 		
-		double raio, pi, area;
+		double pi = 3.14159;
+		double raio;
+		double area;
 		
-		pi = 3.14159;
 		
 		Scanner sc = new Scanner(System.in);
 		
+		// Entrada de dados
 		System.out.println("\n==== Vamos calcular o valor da área de um círculo ====\n");
 		
 		System.out.print("Informe o valor do raio do círculo: ");
 		raio = sc.nextDouble();
 		
+		// Processamento
 		area = pi * Math.pow(raio, 2.00);
 		
+		// Saída de dados
 		System.out.printf("A área do círculo é igual a %.4f", area);
 		
 		sc.close();
