@@ -1,0 +1,49 @@
+/*
+Fazer um programa que leia três valores com ponto flutuante de dupla precisão: A, B, C. Em seguida, calcule e
+mostre:
+
+a) a área do triângulo retângulo que tem A por base e C por altura.
+b) a área do círculo de raio C. (pi = 3,14159)
+c) a área do trapézio que tem A e B por bases e C por altura.
+d) a área do quadrado que tem lado B.
+e) a área do retângulo que tem lados A e B.
+*/
+
+import java.util.Scanner;
+
+public class exercicio06 {
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		double a, b, c, areaTriangulo, areaCirculo, areaTrapezio, areaQuadrado, areaRetangulo, pi;
+		
+		pi = 3.14159;
+		
+		System.out.println("\n=== Vamos calcular a área de algumas formas geometricas ===\n");
+		
+		System.out.print("Informe o valor de 'a': ");
+		a = sc.nextFloat();
+		
+		System.out.print("Informe o valor de 'b': ");
+		b = sc.nextFloat();
+		
+		System.out.print("Informe o valor de 'c': ");
+		c = sc.nextFloat();
+		
+		areaTriangulo = (a * c) / 2;
+		areaCirculo = pi * Math.pow(c, 2.00);
+		areaTrapezio = ((a + b) * c) / 2;
+		areaQuadrado = Math.pow(b, 2.00);
+		areaRetangulo = a * b;
+		
+		System.out.printf("\nA área do Triângulo é igual a: %.3f", areaTriangulo);
+		System.out.printf("\nA área do Círculo é igual a: %.3f", areaCirculo);
+		System.out.printf("\nA área do Trapezio é igual a: %.3f", areaTrapezio);
+		System.out.printf("\nA área do Quadrado é igual a: %.3f", areaQuadrado);
+		System.out.printf("\nA área do Retângulo é igual a: %.3f", areaRetangulo);
+		
+		sc.close();
+	}
+}
