@@ -6,7 +6,8 @@ O objetivo é acompanhar minha evolução na linguagem, registrar aprendizados e
 
 ## Conteúdo
 
-- Módulo 01 - Estrutura condicional
+- Módulo 01 - Estrutura sequencial
+- Modulo 02 - Estrutura condicional
 
 ## Ferramentas
 
