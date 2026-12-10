@@ -17,6 +17,7 @@ import java.util.Scanner;
  * Renda. No exemplo fornecido (abaixo) a taxa é de 8% sobre 1000.00 + 18% sobre 2.00, o que resulta em R$ 80.36 no total. O valor deve ser impresso com duas casas decimais.  
  */
 public class Exercicio08 {
+	
 	public static void main(String[] args) {
 		
 		Double vlrSalario;

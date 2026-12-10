@@ -5,6 +5,7 @@ import java.util.Scanner;
  * Obviamente se o valor não estiver em nenhum destes intervalos, deverá ser impressa a mensagem "Fora do intervalo". 
  */
 public class Exercicio06 {
+	
 	public static void main(String[] args) {
 		
 		Double valor;

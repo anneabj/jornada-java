@@ -1,0 +1,6 @@
+# Eclipse
+.metadata/
+**/.settings/
+
+# Arquivos compilados Java
+**/bin/

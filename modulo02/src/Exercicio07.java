@@ -9,6 +9,7 @@ import java.util.Scanner;
  * Se o ponto estiver sobre um dos eixos escreva "Eixo X" ou "Eixo Y", conforme a situação.
  */
 public class Exercicio07 {
+	
 	public static void main(String[] args) {
 		
 		Double x, y;

@@ -11,6 +11,7 @@ import java.util.Scanner;
  *5			Refrigerante		R$ 1.50
  */
 public class Exercicio05 {
+	
 	public static void main(String[] args) {
 		
 		int cod, qtd;

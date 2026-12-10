@@ -5,6 +5,7 @@ import java.util.Scanner;
  * mínima de 1 hora e máxima de 24 horas.
  */
 public class Exercicio04 {
+	
 	public static void main(String[] args) {
 		
 		int horaInicial, horaFinal, duracao;

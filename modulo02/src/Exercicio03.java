@@ -4,6 +4,7 @@ import java.util.Scanner;
  * Atenção: os números devem poder ser digitados em ordem crescente ou decrescente.
  */
 public class Exercicio03 {
+	
 	public static void main(String[] args) {
 		
 		int a, b;
