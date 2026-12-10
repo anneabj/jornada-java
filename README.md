@@ -8,6 +8,7 @@ O objetivo é acompanhar minha evolução na linguagem, registrar aprendizados e
 
 - Módulo 01 - Estrutura sequencial
 - Modulo 02 - Estrutura condicional
+- Modulo 03 - Estruturas repetitivas
 
 ## Ferramentas
 
